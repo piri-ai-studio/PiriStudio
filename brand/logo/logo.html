@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Piri Studio · logo (versione web)</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Logo «Legame»: Outfit 600, spaziatura -0.035em; i puntini delle due «i» sono una sola barra.
+   Usa la «ı» senza puntino (U+0131) dentro .ri: la barra la disegna ::before. */
+.piri-logo{font-family:'Outfit',system-ui,sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1;white-space:nowrap;color:#020202}
+.piri-logo .ri{position:relative;display:inline-block}
+.piri-logo .ri::before{content:"";position:absolute;left:.075em;right:.075em;top:.06em;height:.105em;border-radius:1em;background:currentColor}
+body{margin:0;display:grid;gap:40px;padding:60px;font-family:system-ui}
+.dark{background:#020202;padding:40px;color:#fff}.petrol{background:#0D324D;padding:40px}
+</style>
+</head>
+<body>
+<div class="piri-logo" style="font-size:96px">P<span class="ri">ırı</span> Studio</div>
+<div class="dark"><div class="piri-logo" style="font-size:96px;color:#fff">P<span class="ri">ırı</span> Studio</div></div>
+<div class="petrol"><div class="piri-logo" style="font-size:96px;color:#fff">P<span class="ri">ırı</span> Studio</div></div>
+</body>
+</html>
