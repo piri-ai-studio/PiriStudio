@@ -20,7 +20,8 @@ Logo **«Legame»**: i puntini delle due «i» di *Piri* sono uniti in una sola 
 - `simbolo/` simbolo in SVG e PNG trasparente (nero, bianco, petrolio; 1024 e 2048 px)
 - `icone/` icona app 1024 (petrolio e nero), icona iPhone 180, favicon 64, avatar social 1080
 - `palette/` scheda colori PNG e SVG
-- `logo/logo.html` logo completo in versione web (CSS + Outfit). Le versioni SVG/PNG/PDF con le lettere convertite in forme arrivano appena c'è il file del font.
+- `logo/` logo completo con lettere convertite in tracciati (Outfit SemiBold): orizzontale, breve («Piri»), verticale e con simbolo, in nero, bianco e petrolio; SVG, PNG trasparente e PDF vettoriale. `logo.html` è la versione web (CSS + Google Fonts).
+- `biglietti/` biglietto da visita Matteo Catalano: PDF per la tipografia (91×61 mm con 3 mm di abbondanza, testi in tracciati; pag. 1 fronte nero, pag. 2 retro blu, pag. 3 retro bianco), anteprima PNG e SVG sorgenti.
 
 ## Regole veloci
 - Area di rispetto: metà dell'altezza della «P» tutto intorno.
