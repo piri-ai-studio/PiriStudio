@@ -167,13 +167,13 @@ p{margin:0}
 
 /* footer */
 footer{background:var(--k);color:#C9CCD1;padding:56px 0 calc(32px + var(--safe-b));font-size:14px}
-footer .top{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer .top{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:32px}
 footer .wm{font-size:40px;color:var(--w)}
 footer h4{margin:0 0 12px;font:600 13px 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--pl)}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 footer a{text-decoration:none}footer a:hover{color:var(--w)}
 footer .legal{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#9DA2AB;font-size:13px}
-@media(max-width:760px){footer .top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){footer .top{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){footer .top{grid-template-columns:minmax(0,1fr)}}
 
 /* intro con il logo */
 #intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--k);color:var(--w);cursor:pointer;animation:introBg .6s ease 1.35s forwards,introOut .5s ease 2.2s forwards}
@@ -426,19 +426,6 @@ footer .legal{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255
         <div class="pcard k" aria-hidden="true"><div class="m-stars"><div class="st"><i></i><i></i><i></i><i></i><i></i></div><p>«Grazie mille, vi aspettiamo per la degustazione di sabato!» — risposta suggerita</p></div></div>
       </article>
 
-      <article class="pitem rv">
-        <div>
-          <h3><span class="sym"><i></i><i></i><i></i></span>Preventivi e contratti</h3>
-          <ul>
-            <li>Il preventivo si compone mentre parli col cliente: voci, rate, totale.</li>
-            <li>Un tocco e diventa contratto su Google Docs, salvato in Drive e spedito via Gmail.</li>
-            <li>Bilancio dell'anno e calendario sempre aggiornati.</li>
-          </ul>
-          <p class="who">Lo usiamo noi, ogni giorno: <b>Pirintivatore</b></p>
-        </div>
-        <div class="pcard w" aria-hidden="true"><div class="m-quote"><div><div class="l"><span>Assistenza · 12 mesi</span><b>€ 4.200</b></div><div class="l"><span>Funzione aggiuntiva</span><b>€ 600</b></div><div class="l"><span>Dominio ed email</span><b>a parte</b></div></div><div class="tot"><span>Totale</span><b id="qtot">€ 4.800</b></div></div></div>
-      </article>
-
       <p class="more rv">…e molto altro, su misura.</p>
     </div>
   </section>
@@ -476,9 +463,10 @@ footer .legal{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255
       <div><span class="wm">P<span class="ri">ırı</span> Studio</span><p style="margin-top:14px;max-width:34ch">Software, systems &amp; AI. Strumenti su misura per chi lavora.</p></div>
       <div><h4>Studio</h4><ul><li><a href="#prodotti">Prodotti</a></li><li><a href="#come">Come lavoriamo</a></li><li><a href="#contatti">Contatti</a></li></ul></div>
       <div><h4>Contatti</h4><ul><li><a href="mailto:info@piristudio.it">info@piristudio.it</a></li><li><a href="tel:+393923128834">+39 392 3128834</a></li><li>Asti, Italia</li></ul></div>
+      <div><h4>Dati fiscali</h4><ul><li>Catalano Matteo</li><li>Via Cesare Balbo 2, 14100 Asti (AT)</li><li>P.IVA 01766080053</li><li>C.F. CTLMTT90D04A479R</li><li>Regime forfettario (L. 190/2014)</li></ul></div>
     </div>
     <div class="legal">
-      <span>© 2026 Piri Studio · Catalano Matteo · P.IVA 01766080053 · Via Cesare Balbo 2, 14100 Asti (AT)</span>
+      <span>© 2026 Piri Studio di Catalano Matteo · P.IVA 01766080053</span>
       <span>Impossibile? Proviamoci.</span>
     </div>
   </div>
