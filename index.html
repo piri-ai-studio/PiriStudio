@@ -176,7 +176,13 @@ footer .legal{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255
 @media(max-width:900px){footer .top{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){footer .top{grid-template-columns:minmax(0,1fr)}}
 
 /* intro con il logo */
-#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--k);color:var(--w);cursor:pointer;animation:introBg .6s ease 1.35s forwards,introOut .5s ease 2.2s forwards}
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--k);color:var(--w);cursor:pointer;transition:background-color .7s ease}
+#intro.fly{background-color:rgba(2,2,2,0);pointer-events:none}
+#intro .wm{transform-origin:0 0;transition:transform .85s cubic-bezier(.65,0,.25,1)}
+#intro.fly small{opacity:0!important;transition:opacity .25s}
+body.intro-on .nav nav{opacity:0}
+body.intro-on .nav .wm{visibility:hidden}
+.nav nav{transition:opacity .5s ease}
 #intro .iw{display:flex;flex-direction:column;align-items:center;gap:18px}
 #intro .wm{font-size:clamp(56px,14vw,128px);animation:introUp .7s cubic-bezier(.2,.8,.2,1) both}
 #intro .ri::before{transform:scaleX(0);transform-origin:left center;animation:introBar .5s cubic-bezier(.6,0,.2,1) .7s forwards}
@@ -184,8 +190,6 @@ footer .legal{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255
 @keyframes introUp{from{opacity:0;transform:translateY(24px)}}
 @keyframes introBar{to{transform:scaleX(1)}}
 @keyframes introFade{to{opacity:.75}}
-@keyframes introBg{to{background:var(--p)}}
-@keyframes introOut{to{opacity:0;visibility:hidden}}
 
 /* entrata delle sezioni */
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
@@ -299,7 +303,7 @@ footer .legal{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255
 .sendov .st2,.sendov .disc b{font-family:'Outfit',sans-serif}
 </style>
 </head>
-<body>
+<body class="intro-on">
 <div id="intro" aria-hidden="true"><div class="iw"><span class="wm">P<span class="ri">ırı</span> Studio</span><small>Software, systems &amp; AI</small></div></div>
 
 <header class="nav">
@@ -577,7 +581,24 @@ function pubblicaOvunque(o) {
 
 /* intro */
 const intro = document.getElementById('intro');
-if (intro) { const go = () => intro.remove(); intro.addEventListener('click', go); setTimeout(go, 2800); }
+if (intro) {
+  const done = () => { intro.remove(); document.body.classList.remove('intro-on'); };
+  if (reduceMotion()) done();
+  else {
+    let flown = false;
+    const fly = () => {
+      if (flown) return; flown = true;
+      const big = intro.querySelector('.wm'), small = document.querySelector('.nav .wm');
+      const a = big.getBoundingClientRect(), b = small.getBoundingClientRect(), k = b.height / a.height;
+      big.style.transform = 'translate(' + (b.left - a.left) + 'px,' + (b.top - a.top) + 'px) scale(' + k + ')';
+      intro.classList.add('fly');
+      setTimeout(() => document.body.classList.remove('intro-on'), 450);
+      setTimeout(done, 900);
+    };
+    intro.addEventListener('click', fly);
+    setTimeout(fly, 1500);
+  }
+}
 
 /* rete in pagina: stessa idea di pubblicaOvunque, in loop */
 const CH = [['sito','Sito','aggiornato'],['ig','Instagram','post e storia'],['wa','WhatsApp','messaggio ai clienti'],['maps','Google Maps','orari e novità'],['canva','Gestionale','tutto registrato']];
