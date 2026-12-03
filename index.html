@@ -144,6 +144,34 @@ p{margin:0}
 .m-quote .tot{background:var(--p);color:var(--w);border-radius:16px;padding:16px 18px;display:flex;justify-content:space-between;align-items:baseline}
 .m-quote .tot b{font:600 30px 'Outfit',sans-serif}
 
+/* clienti */
+.cli{background:var(--k);color:var(--w);padding:clamp(64px,9vw,120px) 0 clamp(72px,10vw,130px);overflow:hidden}
+.cli .sechead p{color:#9DA2AB}
+.marq{display:flex;width:max-content;gap:0;margin:0 0 clamp(40px,6vw,72px);animation:marq 28s linear infinite}
+.marq span{display:inline-flex;align-items:center;gap:clamp(20px,3vw,40px);padding-right:clamp(20px,3vw,40px);font:600 clamp(44px,8vw,112px)/1 'Outfit',sans-serif;letter-spacing:-.035em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.35)}
+.marq span .sym{font-size:.42em;color:var(--pl);-webkit-text-stroke:0}
+.marq span:nth-child(3n+2){color:var(--w);-webkit-text-stroke:0}
+@keyframes marq{to{transform:translateX(-50%)}}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.cc{position:relative;display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:#111418;min-height:520px;transition:transform .5s var(--ease)}
+.cc:hover{transform:translateY(-6px)}
+.cc .top{position:relative;height:300px;display:flex;align-items:flex-end;padding:28px;overflow:hidden}
+.cc .top .big{position:absolute;left:-.04em;bottom:-.16em;font:600 clamp(150px,15vw,220px)/.8 'Outfit',sans-serif;letter-spacing:-.06em;opacity:.16;white-space:nowrap;transition:transform 1.2s var(--ease)}
+.cc:hover .top .big{transform:translateX(-14%)}
+.cc .top b{position:relative;font:600 clamp(30px,2.6vw,38px)/1.02 'Outfit',sans-serif;letter-spacing:-.025em}
+.cc.c1 .top{background:var(--p)}
+.cc.c2 .top{background:var(--w);color:var(--k)}
+.cc.c3 .top{background:var(--pl);color:var(--k)}
+.cc .bot{padding:24px 28px 28px;display:flex;flex-direction:column;gap:14px;flex:1}
+.cc .kind{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--pl);font-weight:600}
+.cc .bot p{color:#C9CCD1}
+.cc .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.cc .tags span{font:500 13px 'Outfit',sans-serif;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px}
+.cc a.out{font:600 14px 'Outfit',sans-serif;text-decoration:none;color:var(--w);display:inline-flex;gap:6px;align-items:center}
+.cc a.out:hover{color:var(--pl)}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}.cc{min-height:0}.cc .top{height:220px}}
+@media(prefers-reduced-motion:reduce){.marq{animation:none}.cc,.cc .top .big{transition:none}}
+
 /* come lavoriamo */
 .tech{padding:clamp(64px,9vw,120px) 0;background:var(--p);color:var(--w)}
 .tech .sechead p{color:#C4D6E3}
@@ -311,6 +339,7 @@ body.intro-on .nav .wm{visibility:hidden}
     <a class="wm" href="#top" aria-label="Piri Studio, torna su">P<span class="ri">ırı</span> Studio</a>
     <nav aria-label="Sezioni">
       <a href="#prodotti">Prodotti</a>
+      <a href="#clienti">Clienti</a>
       <a href="#come">Come lavoriamo</a>
       <a class="btn sm" href="#contatti">Parliamone</a>
     </nav>
@@ -358,7 +387,7 @@ body.intro-on .nav .wm{visibility:hidden}
             <li>Pensato per il telefono, con Oggi, Da fare e Annulla sempre a portata di dito.</li>
             <li>Si collega a Google Fogli, Calendar, Drive e Gmail.</li>
           </ul>
-          <p class="who">Lo usano: <b>Black Sheep</b> · <b>Daniella Pasticceria</b> · <b>Malìa</b> · <b>Jack Madden Irish Pub</b> · <b>Officina Vitale</b></p>
+          <p class="who">Lo usano: <b>Black Sheep</b> · <b>Daniella Pasticceria</b></p>
         </div>
         <div class="pcard" aria-hidden="true"><div class="m-list"><div class="m-row"><i></i><span></span><em>Oggi</em></div><div class="m-row"><i></i><span style="width:70%"></span><em>Pronto</em></div><div class="m-row"><i></i><span style="width:85%"></span><em>In corso</em></div><div class="m-row"><i></i><span style="width:55%"></span><em>Nuovo</em></div></div></div>
       </article>
@@ -385,7 +414,6 @@ body.intro-on .nav .wm{visibility:hidden}
             <li>Va su sito, Instagram, Facebook e Google Maps, con la grafica già pronta.</li>
             <li>Post e storie generati con i tuoi colori.</li>
           </ul>
-          <p class="who">Lo usano: <b>Distilleria Mazzetti</b> · <b>Quotty Craft</b> · <b>Malìa</b></p>
           <div class="act"><button class="btn sm" type="button" data-demo="pubblica">Prova la demo</button></div>
         </div>
         <div class="pcard" aria-hidden="true"><div class="m-stars"><div class="st" style="gap:10px"><i style="clip-path:none;border-radius:8px"></i><i style="clip-path:none;border-radius:50%"></i><i style="clip-path:none;border-radius:8px"></i><i style="clip-path:none;border-radius:50%"></i></div><p>«Venerdì apriamo fino a mezzanotte» → su tutti i canali, in un tocco.</p></div></div>
@@ -412,7 +440,6 @@ body.intro-on .nav .wm{visibility:hidden}
             <li>Confronto riga per riga con quello che avevi ordinato.</li>
             <li>Riconosce anche le carte collezionabili e ne stima il prezzo.</li>
           </ul>
-          <p class="who">Lo usano: <b>Malìa</b> · <b>Officina Vitale</b> · <b>Cartacadabra</b></p>
         </div>
         <div class="pcard" aria-hidden="true"><div class="m-doc"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="m-json">{ fornitore: ✓, righe: 12, totale: ✓ }</div></div>
       </article>
@@ -425,12 +452,45 @@ body.intro-on .nav .wm{visibility:hidden}
             <li>Orari della settimana e giorni speciali, pubblicati ovunque.</li>
             <li>Avvisi pronti per post e storie: ferie, chiusure, eventi.</li>
           </ul>
-          <p class="who">Lo usano: <b>Distilleria Mazzetti</b> · <b>Malìa</b> · <b>Jack Madden Irish Pub</b></p>
         </div>
         <div class="pcard k" aria-hidden="true"><div class="m-stars"><div class="st"><i></i><i></i><i></i><i></i><i></i></div><p>«Grazie mille, vi aspettiamo per la degustazione di sabato!» — risposta suggerita</p></div></div>
       </article>
 
       <p class="more rv">…e molto altro, su misura.</p>
+    </div>
+  </section>
+
+  <section class="cli" id="clienti">
+    <div class="marq" aria-hidden="true"><span>Daniella <span class="sym"><i></i><i></i><i></i></span></span><span>Black Sheep <span class="sym"><i></i><i></i><i></i></span></span><span>Universi Sensibili <span class="sym"><i></i><i></i><i></i></span></span><span>Daniella <span class="sym"><i></i><i></i><i></i></span></span><span>Black Sheep <span class="sym"><i></i><i></i><i></i></span></span><span>Universi Sensibili <span class="sym"><i></i><i></i><i></i></span></span></div>
+    <div class="wrap">
+      <div class="sechead rv"><h2>Clienti</h2><p>Attività vere, con problemi veri. Ognuna ha il suo strumento, costruito intorno a come lavora.</p></div>
+      <div class="cgrid">
+        <article class="cc c1 rv">
+          <div class="top"><span class="big" aria-hidden="true">Daniella</span><b>Daniella<br>Pasticceria</b></div>
+          <div class="bot">
+            <span class="kind">Pasticceria · Asti</span>
+            <p>Ordini dal sito, da WhatsApp e dal banco in un'unica lista, con il giorno di ritiro e l'avviso quando ne arriva uno nuovo. Il sito mostra i dolci come su un bancone.</p>
+            <div class="tags"><span>Gestionale ordini</span><span>Sito a bancone</span><span>WhatsApp</span></div>
+          </div>
+        </article>
+        <article class="cc c2 rv">
+          <div class="top"><span class="big" aria-hidden="true">Sheep</span><b>Black<br>Sheep</b></div>
+          <div class="bot">
+            <span class="kind">Burger · Asti</span>
+            <p>Gestionale per ordini e delivery, sito con menu e ordine diretto, orari sempre aggiornati e assistenza continua.</p>
+            <div class="tags"><span>Gestionale</span><span>Ordini multicanale</span><span>Sito</span></div>
+            <a class="out" href="https://www.blacksheepburger.it/">blacksheepburger.it →</a>
+          </div>
+        </article>
+        <article class="cc c3 rv">
+          <div class="top"><span class="big" aria-hidden="true">Universi</span><b>Universi<br>Sensibili</b></div>
+          <div class="bot">
+            <span class="kind">Arte e poesia · in viaggio</span>
+            <p>Il sito del progetto di Antonio Catalano: spettacoli, date e un negozio di libri e opere, con ordine confermato da codice e QR.</p>
+            <div class="tags"><span>Sito e negozio</span><span>Conferma con QR</span><span>Date in tour</span></div>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -465,7 +525,7 @@ body.intro-on .nav .wm{visibility:hidden}
   <div class="wrap">
     <div class="top">
       <div><span class="wm">P<span class="ri">ırı</span> Studio</span><p style="margin-top:14px;max-width:34ch">Software, systems &amp; AI. Strumenti su misura per chi lavora.</p></div>
-      <div><h4>Studio</h4><ul><li><a href="#prodotti">Prodotti</a></li><li><a href="#come">Come lavoriamo</a></li><li><a href="#contatti">Contatti</a></li></ul></div>
+      <div><h4>Studio</h4><ul><li><a href="#prodotti">Prodotti</a></li><li><a href="#clienti">Clienti</a></li><li><a href="#come">Come lavoriamo</a></li><li><a href="#contatti">Contatti</a></li></ul></div>
       <div><h4>Contatti</h4><ul><li><a href="mailto:info@piristudio.it">info@piristudio.it</a></li><li><a href="tel:+393923128834">+39 392 3128834</a></li><li>Asti, Italia</li></ul></div>
       <div><h4>Dati fiscali</h4><ul><li>Catalano Matteo</li><li>Via Cesare Balbo 2, 14100 Asti (AT)</li><li>P.IVA 01766080053</li><li>C.F. CTLMTT90D04A479R</li><li>Regime forfettario (L. 190/2014)</li></ul></div>
     </div>
